@@ -133,9 +133,10 @@ cd /opt/ezw/data
 sudo nano configuration.json
 ```
 
-Paste the following content:
 
 This JSON is the wheel hardware profile table for the ez-Wheel SWD drives: each entry (like SWD_125.4, which your .ini files point to via HWConfigurationEntry) gives the motor's electrical steps per revolution, pole pairs, gearbox reduction ratio, and wheel diameter (125 mm), so the service can convert motor rotation into wheel speed and distance.
+
+### Paste the following content:
 
 ```json
 [
