@@ -92,7 +92,7 @@ coreNodeId = 6
 coreNodeIsMaster = true # Slave:false Master:true
 canDevice = can0
 dbusNamespace = swd_left
-HWConfigurationEntry = SWD_125.4
+HWConfigurationEntry = SWD_125.4  # if your wheel is 14 gear ratio put SWD_125.14
 HWConfigurationFile = /opt/ezw/data/configuration.json
 CANOpenEDSFile = /opt/ezw/usr/etc/ezw-canopen-dico/swd_core.eds
 ```
