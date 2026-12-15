@@ -137,22 +137,79 @@ Paste the following content:
 
 ```json
 [
-  {
-    "name": "SWD_125.4",
-    "nbStepRevolutionElec": 6,
-    "nbPolePair": 5,
-    "reduction": 3.6521,
-    "diameter": 125.0,
-    "comment": "ratio 4 => 84 / 23"
-  },
-  {
-    "name": "SWD_125.14",
-    "nbStepRevolutionElec": 6,
-    "nbPolePair": 5,
-    "reduction": 13.7336,
-    "diameter": 125.0,
-    "comment": "ratio 14 => 3969 / 289"
-  }
+   {
+      "name": "SWD_CORE",
+      "nbStepRevolutionElec": 6,
+      "nbPolePair": 5,
+      "reduction": 14.0,
+      "diameter": 125.0,
+      "comment": "Keep it for retro compatibility with older configurations in ezw-smc-core"
+   },
+   {
+      "name": "SWD_CORE.0",
+      "nbStepRevolutionElec": 6,
+      "nbPolePair": 5,
+      "reduction": 1.0,
+      "diameter": 125.0,
+      "comment": "ratio 0 => 1 / 1 => no gearbox, diameter 125mm by default if not specified"
+   },
+   {
+      "name": "SWD_CORE.4",
+      "nbStepRevolutionElec": 6,
+      "nbPolePair": 5,
+      "reduction": 3.7059,
+      "diameter": 125.0,
+      "comment": "ratio 4 => 63 / 17, diameter 125mm by default if not specified"
+   },
+   {
+      "name": "SWD_CORE.14",
+      "nbStepRevolutionElec": 6,
+      "nbPolePair": 5,
+      "reduction": 13.7336,
+      "diameter": 125.0,
+      "comment": "ratio 14 => 3969 / 289, diameter 125mm by default if not specified"
+   },
+   {
+      "name": "SWD_CORE.25",
+      "nbStepRevolutionElec": 6,
+      "nbPolePair": 5,
+      "reduction": 25.0147,
+      "diameter": 125.0,
+      "comment": "ratio 25 => 1701 / 68, diameter 125mm by default if not specified"
+   },
+   {
+      "name": "SWD_CORE.50",
+      "nbStepRevolutionElec": 6,
+      "nbPolePair": 5,
+      "reduction": 50.8950,
+      "diameter": 125.0,
+      "comment": "ratio 50 =>, 250047 / 4913, diameter 125mm by default if not specified"
+   },
+   {
+      "name": "SWD_CORE.100",
+      "nbStepRevolutionElec": 6,
+      "nbPolePair": 5,
+      "reduction": 99.5075,
+      "diameter": 125.0,
+      "comment": "ratio 100 =>, 204687 / 2057, diameter 125mm by default if not specified"
+   },
+   {
+      "name": "SWD_125.4",
+      "nbStepRevolutionElec": 6,
+      "nbPolePair": 5,
+      "reduction": 3.6521,
+      "diameter": 125.0,
+      "comment": "ratio 4 => 84 / 23"
+   },
+   {
+      "name": "SWD_125.14",
+      "nbStepRevolutionElec": 6,
+      "nbPolePair": 5,
+      "reduction": 13.7336,
+      "diameter": 125.0,
+      "comment": "ratio 14 => 3969 / 289"
+   }
+ 
 ]
 ```
 
